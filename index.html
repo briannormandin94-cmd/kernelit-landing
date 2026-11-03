@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kernel IT — Tu departamento de sistemas</title>
-<meta name="description" content="Kernel IT es tu departamento de sistemas. Gestionamos equipos, cuentas, accesos y herramientas digitales para que tu empresa trabaje sin preocuparse por su tecnología.">
+<title>Kernel IT — Soporte IT para empresas</title>
+<meta name="description" content="Soporte IT para empresas. Gestionamos equipos, cuentas, accesos y seguridad para que tu empresa trabaje sin preocuparse por su tecnología.">
 <meta name="theme-color" content="#33415C">
 <link rel="icon" href="favicon.png" type="image/png">
-<meta property="og:title" content="Kernel IT — Tu departamento de sistemas">
+<meta property="og:title" content="Kernel IT — Soporte IT para empresas">
 <meta property="og:description" content="Gestionamos equipos, cuentas, accesos y herramientas digitales de tu empresa, de forma remota y continua.">
 <meta property="og:image" content="https://kernelit.tech/og-image.png">
 <meta property="og:url" content="https://kernelit.tech">
@@ -52,8 +52,11 @@ section:nth-of-type(even){background:var(--bg-alt);border-top:1px solid var(--li
 .btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .btn-primary{background:var(--btn-bg);color:var(--btn-ink)}
 .btn-primary:hover{background:var(--btn-hover)}
+.btn-secondary{background:transparent;color:var(--ink);border-color:var(--line-strong)}
+.btn-secondary:hover{border-color:var(--accent);background:var(--accent-soft)}
 .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line-strong);padding:9px 16px;font-size:14px}
 .btn-ghost:hover{border-color:var(--accent)}
+.btn-group{display:flex;flex-wrap:wrap;gap:12px}
 /* NAV */
 header{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
 nav{display:flex;align-items:center;justify-content:space-between;padding:16px 28px;max-width:1120px;margin:0 auto}
@@ -67,6 +70,7 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:16px 2
 .hero{padding:96px 0 88px}
 .hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:48px}}
+.eyebrow{font-family:var(--mono);font-size:13px;font-weight:500;letter-spacing:.08em;color:var(--ink-faint);margin-bottom:18px;display:block}
 .hero .lead{font-size:18px;color:var(--ink-soft);max-width:42ch;margin:24px 0 34px}
 .hero-note{font-size:14px;color:var(--ink-faint);margin-top:16px;max-width:40ch}
 .panel{background:var(--surface);border:1px solid var(--line-strong);border-radius:14px;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,.35)}
@@ -115,8 +119,14 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:16px 2
 .cierre-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
 @media(max-width:860px){.cierre-grid{grid-template-columns:1fr;gap:28px}}
 .cierre p{color:var(--ink-soft);font-size:17px;margin-bottom:28px}
+.cierre .alt{font-size:14.5px;color:var(--ink-faint);margin:18px 0 0}
+.cierre .alt a{color:var(--ink-soft)}
+/* FOOTER */
 footer{padding:36px 0 48px;font-size:14px;color:var(--ink-faint)}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.footer-links{display:flex;gap:20px;flex-wrap:wrap}
+.footer-links a{text-decoration:none;color:var(--ink-soft)}
+.footer-links a:hover{color:var(--ink);text-decoration:underline}
 @media(prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}}
 </style>
 </head>
@@ -129,23 +139,27 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <a href="#como-funciona">Cómo funciona</a>
       <a href="#como-trabajamos">Cómo trabajamos</a>
     </div>
-    <a class="btn btn-ghost" href="mailto:info@kernelit.tech?subject=Diagn%C3%B3stico%20inicial">Solicitar diagnóstico</a>
+    <a class="btn btn-ghost" href="https://calendar.app.google/iXtQB3u5JoyxjHit9" target="_blank" rel="noopener">Agendar diagnóstico</a>
   </nav>
 </header>
 
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
+      <span class="eyebrow">SOPORTE IT PARA EMPRESAS</span>
       <h1>Tu departamento de sistemas.</h1>
       <p class="lead">Nos encargamos de que la tecnología de tu empresa funcione sin que tengas que pensar en ella. Equipos, cuentas, accesos y seguridad, siempre al día.</p>
-      <a class="btn btn-primary" href="mailto:info@kernelit.tech?subject=Diagn%C3%B3stico%20inicial">Solicitar diagnóstico</a>
+      <div class="btn-group">
+        <a class="btn btn-primary" href="https://calendar.app.google/iXtQB3u5JoyxjHit9" target="_blank" rel="noopener">Agendar diagnóstico</a>
+        <a class="btn btn-secondary" href="https://wa.me/5491167118357?text=Hola%2C%20quiero%20consultar%20por%20el%20servicio%20de%20Kernel%20IT" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
+      </div>
       <p class="hero-note">El primer paso es un diagnóstico inicial de tu entorno tecnológico.</p>
     </div>
     <div class="panel" aria-label="Ejemplo de diagnóstico de IT">
       <div class="panel-head"><span>Estado de IT</span><div class="panel-dots"><i></i><i></i><i></i></div></div>
       <div class="panel-body" id="statusPanel">
-        <div class="status-row status-red"><span class="status-dot"></span><div class="status-text"><b>DESORDENADO</b><span>Cuentas personales, accesos sin control y equipos sin gestión centralizada.</span></div></div>
-        <div class="status-row status-amber"><span class="status-dot"></span><div class="status-text"><b>EN ORDEN</b><span>Cuentas y herramientas organizadas, con accesos definidos.</span></div></div>
+        <div class="status-row status-red"><span class="status-dot"></span><div class="status-text"><b>INFORMAL</b><span>Cuentas personales, accesos sin control y equipos sin gestión centralizada.</span></div></div>
+        <div class="status-row status-amber"><span class="status-dot"></span><div class="status-text"><b>REACTIVO</b><span>Hay algo de orden, pero nadie lo mantiene: las cosas se resuelven cuando fallan.</span></div></div>
         <div class="status-row status-green"><span class="status-dot"></span><div class="status-text"><b>GESTIONADO</b><span>Equipos administrados, accesos controlados y soporte continuo.</span></div></div>
       </div>
     </div>
@@ -210,13 +224,24 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <h2>Empecemos por entender tu entorno de IT.</h2>
     <div>
       <p>Coordinemos un diagnóstico inicial. Te contamos qué funciona, qué conviene mejorar y por dónde empezar.</p>
-      <a class="btn btn-primary" href="mailto:info@kernelit.tech?subject=Diagn%C3%B3stico%20inicial">Escribir a info@kernelit.tech</a>
+      <div class="btn-group">
+        <a class="btn btn-primary" href="https://calendar.app.google/iXtQB3u5JoyxjHit9" target="_blank" rel="noopener">Agendar diagnóstico</a>
+        <a class="btn btn-secondary" href="https://wa.me/5491167118357?text=Hola%2C%20quiero%20consultar%20por%20el%20servicio%20de%20Kernel%20IT" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
+      </div>
+      <p class="alt">También podés escribirnos a <a href="mailto:info@kernelit.tech?subject=Diagn%C3%B3stico%20inicial">info@kernelit.tech</a></p>
     </div>
   </div>
 </section>
 
 <footer>
-  <div class="wrap"><span>Kernel IT</span><a href="mailto:info@kernelit.tech">info@kernelit.tech</a></div>
+  <div class="wrap">
+    <span>Kernel IT · Soporte IT para empresas</span>
+    <div class="footer-links">
+      <a href="mailto:info@kernelit.tech">info@kernelit.tech</a>
+      <a href="https://wa.me/5491167118357" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://www.linkedin.com/company/kernel-it/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
 </footer>
 
 <script>
