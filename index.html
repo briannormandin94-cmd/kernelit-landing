@@ -115,6 +115,15 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:16px 2
 .fact{border-top:1px solid var(--line-strong);padding-top:20px}
 .fact h3{font-size:20px;margin-bottom:8px}
 .fact p{color:var(--ink-soft);font-size:15.5px}
+/* FAQ */
+.faq-list{border-bottom:1px solid var(--line-strong);max-width:820px}
+.faq-item{border-top:1px solid var(--line-strong)}
+.faq-item summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:24px 0;font-size:19px;font-weight:600}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";font-family:var(--mono);font-size:22px;font-weight:400;color:var(--accent);transition:transform .2s ease;flex-shrink:0}
+.faq-item[open] summary::after{transform:rotate(45deg)}
+.faq-item summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.faq-item p{color:var(--ink-soft);font-size:16.5px;max-width:68ch;padding:0 0 24px}
 /* CIERRE */
 .cierre-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
 @media(max-width:860px){.cierre-grid{grid-template-columns:1fr;gap:28px}}
@@ -138,6 +147,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
       <a href="#servicios">Servicios</a>
       <a href="#como-funciona">Cómo funciona</a>
       <a href="#como-trabajamos">Cómo trabajamos</a>
+      <a href="#preguntas">Preguntas</a>
     </div>
     <a class="btn btn-ghost" href="https://calendar.app.google/iXtQB3u5JoyxjHit9" target="_blank" rel="noopener">Agendar diagnóstico</a>
   </nav>
@@ -153,14 +163,14 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
         <a class="btn btn-primary" href="https://calendar.app.google/iXtQB3u5JoyxjHit9" target="_blank" rel="noopener">Agendar diagnóstico</a>
         <a class="btn btn-secondary" href="https://wa.me/5491167118357?text=Hola%2C%20quiero%20consultar%20por%20el%20servicio%20de%20Kernel%20IT" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
       </div>
-      <p class="hero-note">El primer paso es un diagnóstico inicial de tu entorno tecnológico.</p>
+      <p class="hero-note">El primer paso es un diagnóstico inicial, sin costo, de tu entorno tecnológico.</p>
     </div>
     <div class="panel" aria-label="Ejemplo de diagnóstico de IT">
       <div class="panel-head"><span>Estado de IT</span><div class="panel-dots"><i></i><i></i><i></i></div></div>
       <div class="panel-body" id="statusPanel">
-        <div class="status-row status-red"><span class="status-dot"></span><div class="status-text"><b>INFORMAL</b><span>Cuentas personales, accesos sin control y equipos sin gestión centralizada.</span></div></div>
-        <div class="status-row status-amber"><span class="status-dot"></span><div class="status-text"><b>REACTIVO</b><span>Hay algo de orden, pero nadie lo mantiene: las cosas se resuelven cuando fallan.</span></div></div>
-        <div class="status-row status-green"><span class="status-dot"></span><div class="status-text"><b>GESTIONADO</b><span>Equipos administrados, accesos controlados y soporte continuo.</span></div></div>
+        <div class="status-row status-red"><span class="status-dot"></span><div class="status-text"><b>INFORMAL</b><span>Uso de cuentas personales, accesos sin control y equipos sin administración centralizada.</span></div></div>
+        <div class="status-row status-amber"><span class="status-dot"></span><div class="status-text"><b>REACTIVO</b><span>Herramientas organizadas, pero sin mantenimiento preventivo: los incidentes se resuelven a medida que surgen.</span></div></div>
+        <div class="status-row status-green"><span class="status-dot"></span><div class="status-text"><b>GESTIONADO</b><span>Equipos administrados, accesos controlados y soporte proactivo y continuo.</span></div></div>
       </div>
     </div>
   </div>
@@ -182,13 +192,13 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
   <div class="wrap">
     <div class="section-head">
       <h2>Un solo lugar para gestionar tu IT.</h2>
-      <p>No esperamos a que aparezcan los problemas: ordenamos tu entorno para que sea cada vez más seguro y esté listo para crecer.</p>
+      <p>Nos anticipamos a los problemas y ordenamos tu entorno para que sea cada vez más seguro y esté preparado para crecer.</p>
     </div>
     <div class="rows">
-      <div class="row"><h3>Soporte continuo</h3><p>Cada persona de tu equipo sabe a quién acudir cuando necesita ayuda.</p></div>
-      <div class="row"><h3>Cuentas y accesos</h3><p>Cada persona accede solo a lo que le corresponde. Nos ocupamos de las altas, las bajas y la seguridad de cada cuenta.</p></div>
-      <div class="row"><h3>Equipos y seguridad</h3><p>Los equipos se mantienen actualizados y bajo control, con políticas de seguridad aplicadas de forma centralizada.</p></div>
-      <div class="row"><h3>Consultoría y decisiones</h3><p>Te ayudamos a elegir equipos, herramientas y licencias antes de invertir en la opción equivocada.</p></div>
+      <div class="row"><h3>Soporte continuo</h3><p>Tu equipo cuenta con un canal de soporte claro y tiempos de respuesta definidos.</p></div>
+      <div class="row"><h3>Cuentas y accesos</h3><p>Cada persona accede solo a lo que necesita. Gestionamos altas, bajas, permisos y la seguridad de cada cuenta.</p></div>
+      <div class="row"><h3>Equipos y seguridad</h3><p>Equipos actualizados y monitoreados, con políticas de seguridad aplicadas de forma centralizada.</p></div>
+      <div class="row"><h3>Asesoramiento tecnológico</h3><p>Te asesoramos en la elección de equipos, herramientas y licencias, para que cada inversión sea la adecuada.</p></div>
     </div>
   </div>
 </section>
@@ -197,12 +207,12 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
   <div class="wrap">
     <div class="section-head">
       <h2>Empezás con lo que tenés hoy.</h2>
-      <p>No hace falta una infraestructura perfecta. Primero entendemos dónde estás y después construimos sobre eso.</p>
+      <p>No hace falta una infraestructura perfecta. Primero evaluamos tu situación actual y, a partir de ahí, construimos.</p>
     </div>
     <div class="steps">
-      <div class="step"><span class="step-n">1</span><h3>Conocemos tu empresa</h3><p>Revisamos cómo trabajan hoy y dónde están los problemas.</p></div>
-      <div class="step"><span class="step-n">2</span><h3>Organizamos tu IT</h3><p>Ordenamos las cuentas y los accesos. Desde ahí, todo es más simple de gestionar.</p></div>
-      <div class="step"><span class="step-n">3</span><h3>Nos ocupamos continuamente</h3><p>Kernel IT pasa a ser tu responsable de IT. Tu tecnología se gestiona día a día.</p></div>
+      <div class="step"><span class="step-n">1</span><h3>Diagnóstico</h3><p>Analizamos cómo trabaja tu empresa hoy e identificamos riesgos y oportunidades de mejora.</p></div>
+      <div class="step"><span class="step-n">2</span><h3>Puesta en marcha</h3><p>Ordenamos cuentas, accesos y equipos, y dejamos todo documentado.</p></div>
+      <div class="step"><span class="step-n">3</span><h3>Gestión continua</h3><p>Kernel IT pasa a ser tu responsable de IT: soporte, mantenimiento y seguimiento, todos los meses.</p></div>
     </div>
   </div>
 </section>
@@ -211,10 +221,42 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
   <div class="wrap">
     <div class="section-head"><h2>Cómo trabajamos.</h2></div>
     <div class="facts">
-      <div class="fact"><h3>Tiempos claros</h3><p>Cada pedido tiene un tiempo de respuesta definido, según su urgencia.</p></div>
-      <div class="fact"><h3>Todo registrado</h3><p>Cada pedido queda con su historial, para que nada se pierda.</p></div>
-      <div class="fact"><h3>Trabajo remoto</h3><p>Nos conectamos a tus equipos y resolvemos a distancia.</p></div>
-      <div class="fact"><h3>Experiencia</h3><p>Más de 10 años de experiencia en IT, aplicada a tu empresa.</p></div>
+      <div class="fact"><h3>Tiempos claros</h3><p>Cada solicitud tiene un tiempo de respuesta definido según su prioridad.</p></div>
+      <div class="fact"><h3>Todo registrado</h3><p>Cada solicitud queda registrada con su historial completo.</p></div>
+      <div class="fact"><h3>Atención remota</h3><p>Nos conectamos de forma segura a tus equipos y resolvemos a distancia, sin demoras.</p></div>
+      <div class="fact"><h3>Experiencia</h3><p>Más de 10 años de experiencia en IT, al servicio de tu empresa.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="preguntas">
+  <div class="wrap">
+    <div class="section-head"><h2>Preguntas frecuentes.</h2></div>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>¿Cómo es el diagnóstico inicial? ¿Tiene costo?</summary>
+        <p>No tiene costo ni compromiso. En una reunión revisamos el estado de las cuentas, los equipos, los accesos y las herramientas de tu empresa. Luego te entregamos un informe con la situación de tu IT, los principales riesgos y nuestras recomendaciones.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿Qué incluye el servicio y qué no?</summary>
+        <p>Incluye el soporte del día a día, la gestión de cuentas y accesos, las altas y bajas de usuarios, el monitoreo y las actualizaciones de los equipos, y el asesoramiento sobre tecnología, también cuando necesitás renovar computadoras o sumar licencias. Los cambios más grandes, como una migración, se planifican por separado.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿Qué pasa si se rompe un equipo?</summary>
+        <p>Diagnosticamos la falla y te asesoramos sobre si conviene reparar o reemplazar el equipo. Si se requiere una reparación física, te orientamos para resolverla con un técnico o proveedor, y si hay que reemplazarlo, te ayudamos a elegir el nuevo.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿Necesito tener Google Workspace o Microsoft 365?</summary>
+        <p>No hace falta tenerla para empezar. Para gestionar cuentas, correos y accesos de forma centralizada sí es necesaria una plataforma como Google Workspace o Microsoft 365: si tu empresa todavía no la tiene, la implementamos durante la puesta en marcha.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿Hay permanencia mínima?</summary>
+        <p>Sí, de 2 meses. Luego el servicio se renueva mes a mes y podés darlo de baja con un mes de aviso.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿Cuánto cuesta?</summary>
+        <p>Depende de la cantidad de personas de tu empresa. Después del diagnóstico te enviamos una propuesta con el detalle del servicio y la inversión.</p>
+      </details>
     </div>
   </div>
 </section>
@@ -223,7 +265,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
   <div class="wrap cierre-grid">
     <h2>Empecemos por entender tu entorno de IT.</h2>
     <div>
-      <p>Coordinemos un diagnóstico inicial. Te contamos qué funciona, qué conviene mejorar y por dónde empezar.</p>
+      <p>Coordinemos un diagnóstico inicial sin costo. Te mostramos qué funciona, qué conviene mejorar y por dónde empezar.</p>
       <div class="btn-group">
         <a class="btn btn-primary" href="https://calendar.app.google/iXtQB3u5JoyxjHit9" target="_blank" rel="noopener">Agendar diagnóstico</a>
         <a class="btn btn-secondary" href="https://wa.me/5491167118357?text=Hola%2C%20quiero%20consultar%20por%20el%20servicio%20de%20Kernel%20IT" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
